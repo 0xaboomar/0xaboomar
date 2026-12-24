@@ -2,7 +2,7 @@
 
 Software Engineer at the Open Transit Software Foundation (OSTF), working on [OneBusAway](https://github.com/oneBusAway).
 
-Building stuff and loving to tweak it. Into reading, contemplating, trying new things, exploring the world, enjoying decent conversations with people, and just chilling.
+Build stuff and love tweaking it. Into reading, contemplating, trying new things, exploring the world, enjoying decent conversations with people, and just chilling.
 
 I'm the maintainer of [Watchdog](https://github.com/oneBusAway/watchdog), OneBusAway's open-source observability tool.
 
